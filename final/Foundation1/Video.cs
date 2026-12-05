@@ -50,7 +50,7 @@ public class Video
         _comments.Add(new Comment(author, text));
     }
 
-    // Create a comment list!
+    // Self-explanatory.
     public void DisplayAllComments()
     {
         foreach (Comment c in _comments)
@@ -59,7 +59,7 @@ public class Video
         }
     }
     
-    // Get all the info about this video.
+    // Self-explanatory.
     public void DisplayVideoInfo()
     {
         string time = GetTimeString();

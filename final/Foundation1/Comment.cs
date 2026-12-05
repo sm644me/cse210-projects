@@ -12,7 +12,7 @@ public class Comment
         _text = text;
     }
 
-    // Return a string to display this comment!
+    // Self-explanatory.
     public void Display()
     {
         Console.WriteLine($"{_author}: {_text}");
